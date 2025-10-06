@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body {
+    @apply h-screen w-screen;
+}

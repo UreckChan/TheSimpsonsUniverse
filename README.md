@@ -1,8 +1,4 @@
-<div align="center">
-  <img src="https://thesimpsonsapi.com/hero.webp" alt="The Simpsons Banner" width="300" />
-</div>
-
-# 🍩 Proyecto: The Simpsons API Consumer
+# 🍩 Proyecto: The Simpsons Universe
 
 Aplicación web desarrollada con **React** que consume la API pública de *The Simpsons* para mostrar información sobre los personajes, episodios y lugares del universo de la serie.
 

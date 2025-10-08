@@ -3,11 +3,14 @@ import App from './App.jsx'
 import './style.css'
 import { ApiSimpsonsProvider } from './context/apiSimpsons.jsx'
 import { ThemeProvider } from './context/theme.jsx'
+import { LenguajeProvider } from './context/lenguaje.jsx'
 
 createRoot(document.getElementById('root')).render(
   <ThemeProvider>
-    <ApiSimpsonsProvider>
-      <App />
-    </ApiSimpsonsProvider>
+    <LenguajeProvider>
+      <ApiSimpsonsProvider>
+        <App />
+      </ApiSimpsonsProvider>
+    </LenguajeProvider>
   </ThemeProvider>
 )

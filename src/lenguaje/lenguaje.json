@@ -1,6 +1,35 @@
 {
     "name": "Uriel Gomez Becerril",
     "mail": "urielgomezbecerril@gmail.com",
-    "github": "https://github.com/UreckChan",
-    "linkedin": "https://www.linkedin.com/in/uriel-gomez-becerril/"
+    "github": "https://github.com/UreckChan/TheSimpsonsUniverse",
+    "linkedin": "https://www.linkedin.com/in/uriel-gomez-becerril/",
+    "page-name": "The Simpsons Universe",
+    "header": {
+    "home": {
+      "es": "Inicio",
+      "en": "Home"
+    },
+    "characters": {
+      "es": "Personajes",
+      "en": "Characters"
+    },
+    "episodes": {
+      "es": "Episodios",
+      "en": "Episodes"
+    },
+    "ubications": {
+      "es": "Ubicaciones",
+      "en": "Ubications"
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 Uriel Gomez Becerril.",
+    "copyright-text": {
+        "es": "Todos los derechos reservados.",
+        "en": "All rights reserved."
+    }
+ 
+  }
+
+
 }

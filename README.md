@@ -1,17 +1,57 @@
-# React + Vite
+<div align="center">
+  <img src="https://thesimpsonsapi.com/hero.webp" alt="The Simpsons Banner" width="300" />
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🍩 Proyecto: The Simpsons API Consumer
 
-Currently, two official plugins are available:
+Aplicación web desarrollada con **React** que consume la API pública de *The Simpsons* para mostrar información sobre los personajes, episodios y lugares del universo de la serie.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+El objetivo principal de este proyecto es **practicar el consumo de APIs REST** y la renderización dinámica de datos dentro de una interfaz atractiva y responsiva.
 
-## React Compiler
+---
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## 👨‍💻 Autor
+**Uriel Gomez Becerril**  
+🔗 [Visita mi portafolio](https://ureckchan.github.io/Portfolio/)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# TheSimpsonsUniverse" 
+## 🚀 Características principales
+
+- Consumo de una **API REST pública** mediante `fetch` y hooks de React.  
+- Visualización de **personajes y datos relevantes** de *The Simpsons*.  
+- Interfaz responsiva y moderna.  
+- Manejo de estados de carga y errores.  
+- Código organizado y modular.
+
+---
+
+## 📡 Fuente de datos
+
+Este proyecto **utiliza una API pública que no me pertenece**.  
+La API fue desarrollada por [Facug03](https://github.com/Facug03) y está disponible en:
+
+🔗 **[The Simpsons API](https://thesimpsonsapi.com)**  
+
+> RESTful API for The Simpsons data. Built with NestJS, Prisma, and PostgreSQL.  
+> Más información y documentación en [thesimpsonsapi.com](https://thesimpsonsapi.com/).
+
+---
+
+## 🧰 Tecnologías utilizadas
+
+| Tipo | Herramienta |
+|------|--------------|
+| ⚛️ Frontend | React + Vite |
+| 💅 Estilos | CSS / TailwindCSS |
+| 🌐 API Pública | [The Simpsons API](https://thesimpsonsapi.com) |
+| 🧠 Lógica | JavaScript (ES6+) |
+| 🧩 Control de versiones | Git / GitHub |
+
+---
+
+## 📸 Vista previa
+
+*(Agrega aquí una imagen o captura del proyecto en funcionamiento)*  
+```markdown
+![Captura del proyecto](./screenshot.png)

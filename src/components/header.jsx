@@ -13,10 +13,10 @@ const Header = () => {
   };
 
   return (
-    <header>
-      <div className="logo">
+  <header className=" sticky top-0 flex justify-between items-center py-[1.2rem] px-[2rem]">
+      <div className="flex items-center gap-[0.75rem]">
         <svg
-          className="h-8 w-8"
+          className="logo h-8 w-8"
           fill="none"
           viewBox="0 0 48 48"
           xmlns="http://www.w3.org/2000/svg"
@@ -26,27 +26,28 @@ const Header = () => {
             fill="currentColor"
           ></path>
         </svg>
-        <h2>{dataLenguaje["page-name"]}</h2>
+        <h2 className="text-[1.25rem] font-[700] nowrap">{dataLenguaje["page-name"]}</h2>
       </div>
 
       {/* Botón hamburguesa visible solo en móviles */}
-      <button className="hamburger" onClick={() => setOpen(!open)}>
+      <button className="hamburger block md:hidden bg-none border-none text-[1.5rem] cursor-pointer " onClick={() => setOpen(!open)}>
         ☰
       </button>
 
       {/* Menú */}
-      <div className={`menu ${open ? "open" : ""}`}>
-        <nav className="navigation">
+      <div className={`menu ${open ? "open" : ""}  flex flex-row items-center gap-[1rem]`}>
+ 
+        <nav className="navigation flex items-center gap-[1rem] ">
           <NavLink to="/">{dataLenguaje["header"]["home"][lenguaje]}</NavLink>
           <NavLink to="/characters">{dataLenguaje["header"]["characters"][lenguaje]}</NavLink>
           <NavLink to="/episodes">{dataLenguaje["header"]["episodes"][lenguaje]}</NavLink>
           <NavLink to="/ubications">{dataLenguaje["header"]["ubications"][lenguaje]}</NavLink>
         </nav>
 
-        <div className="settings">
+        <div className="settings flex items-center gap-[1rem]">
           {/* Botón para tema */}
-          <button onClick={toggleTheme} className="theme-toggle">
-            {theme === "light" ? (
+          <button onClick={toggleTheme} className="theme-toggle rounded-md cursor-pointer text-[1.25rem] p-1 hover:scale-110">
+              {theme === "light" ? (
               <svg 
               xmlns="http://www.w3.org/2000/svg" 
               width="20" 
@@ -67,16 +68,20 @@ const Header = () => {
               </svg>
             )}
           </button>
-            <div className="lang-toggle">
-            <button
-              onClick={() => setLenguaje("es")}
-              className={lenguaje === "es" ? "active" : ""}
-            >
+            <div className="lang-toggle flex rounded-[0.5rem]">
+              <button
+                onClick={() => setLenguaje("es")}
+                className={`bg-none border-none cursor-pointer text-[1rem] px-[0.5rem] py-[0.2rem] rounded-[0.4rem] hover:scale-110 ${
+                  lenguaje === "es" ? "active" : ""
+                }`}
+              >
               🇲🇽
             </button>
             <button
               onClick={() => setLenguaje("en")}
-              className={lenguaje === "en" ? "active" : ""}
+              className={`bg-none border-none cursor-pointer text-[1rem] px-[0.5rem] py-[0.2rem] rounded-[0.4rem] hover:scale-110 ${
+                lenguaje === "en" ? "active" : ""
+              }`}
             >
               🇺🇸
             </button>

@@ -71,10 +71,11 @@ header a:hover {
 
 
 .theme-toggle{
-  transition: color 0.3s;
+ 
   border: var(--color-border);
   box-shadow: var(--color-background) 0px 0px 0.5px;
   color: var(--color-text);
+  transition: background-color 0.3s, color 0.3s;
 }
 
 .theme-toggle:hover {
@@ -91,6 +92,7 @@ header a:hover {
 
 .lang-toggle button {
   color: var(--color-text);
+  
 }
 
 .lang-toggle button.active {

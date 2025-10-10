@@ -8,9 +8,12 @@ export default {
     extend: {
       colors: {
         primary: "var(--color-primary)",
-        secondary: "var(--color-secondary)",
-        bg: "var(--color-bg)",
+        background: "var(--color-background)",
         text: "var(--color-text)",
+        card: "var(--color-card)",
+        border: "var(--color-border)",
+        description: "var(--color-description)",
+        copy: "var(--color-copy)",
       },
     },
   },

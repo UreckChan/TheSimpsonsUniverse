@@ -7,7 +7,7 @@
   font-family: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont,
     'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',
     sans-serif;
-}
+  }
 
 /* 🌞 Modo claro */
 .light {
@@ -105,11 +105,6 @@ header a:hover {
   background-color: var(--color-card);
 }
 
-.principal-container{
-  margin-top: 2rem;
-   max-width: 100vh;
-  width: 100vh;
-}
 
 /* Mobile: menú oculto por defecto */
 @media (max-width: 768px) {

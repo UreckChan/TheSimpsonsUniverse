@@ -29,6 +29,20 @@
         "en": "All rights reserved."
     }
  
+  },
+  "index": {
+    "welcome": {
+      "es": "Bienvenido a The Simpsons Universe",
+      "en": "Welcome to The Simpsons Universe"
+    },
+    "description": {
+      "es": "Explora el mundo de Los Simpson: personajes, episodios y ubicaciones.",
+      "en": "Explore the world of The Simpsons: characters, episodes, and locations."
+    },
+    "featured-characters": {
+      "es": "Personajes Destacados",
+      "en": "Featured Characters"
+    }
   }
 
 

@@ -105,6 +105,17 @@ header a:hover {
   background-color: var(--color-card);
 }
 
+.character-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+}
+.character-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
 
 /* Mobile: menú oculto por defecto */
 @media (max-width: 768px) {

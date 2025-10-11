@@ -1,6 +1,7 @@
 import React from 'react';
 import Template from '../template';
 import { useLenguaje } from '../../hooks/useLenguaje';
+import Character from './components/character';
 
 
 const Index = () => {
@@ -31,7 +32,10 @@ const Index = () => {
   {dataLenguaje["index"]["featured-characters"][lenguaje]}
 </h1>
 <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 w-full '>
-
+    <Character image="https://via.placeholder.com/150" name="Character 1" description="Description for Character 1" />
+    <Character image="https://via.placeholder.com/150" name="Character 2" description="Description for Character 2" />
+    <Character image="https://via.placeholder.com/150" name="Character 3" description="Description for Character 3" />
+    <Character image="https://via.placeholder.com/150" name="Character 4" description="Description for Character 4" />
 </div>
 
 </div>

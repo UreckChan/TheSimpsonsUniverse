@@ -14,7 +14,7 @@
   --color-background: #f8f8f5;
   --color-text: #1a1a1a;
   --color-card: #ffffff;
-  --color-border: rgba(0, 0, 0, 0.1);
+  --color-border: rgba(0, 0, 0, 0.15);
   --color-description: #555555;
   --color-copy: #737373;
 }
@@ -24,21 +24,20 @@
   --color-background: #221f10;
   --color-text: #f5f5f5;
   --color-card: #2c2917;
-  --color-border: rgba(255, 255, 255, 0.15);
+  --color-border: rgba(255, 255, 255, 0.3);
   --color-description: #cccccc;
   --color-copy: #aaaaaa;
 }
 
 
 html {
+  
   scroll-behavior: smooth;
   background-color: var(--color-background);
   color: var(--color-text);
   transition: background-color 0.3s, color 0.3s;
 }
-.pageTemplate{
-    height: 100vh;
-}
+
 
 .logo {
     color: var(--color-primary);
@@ -112,10 +111,35 @@ header a:hover {
   transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
 }
 .character-card:hover {
+
   transform: scale(1.05);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+.modal {
+  background-color: var(--color-card);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s, color 0.3s;
+}
+.across{
+  color: var(--color-text);
+  font-weight: bold;
+}
+.across:hover{
+  color: var(--color-primary);
+}
+.image{
+  background-color: var(--color-primary);
+  border: 0.75rem solid var(--color-border);
+  box-shadow: 0 4px 25px var(--color-border);
+  transition: border-color 0.3s;
 }
 
+.cites{
+  border-left: 4px solid var(--color-primary);
+  color: var(--color-description);
+}
 
 /* Mobile: menú oculto por defecto */
 @media (max-width: 768px) {

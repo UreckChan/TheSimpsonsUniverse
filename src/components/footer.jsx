@@ -3,7 +3,7 @@ import { useLenguaje } from "../hooks/useLenguaje";
 const Footer = () => {
   const { dataLenguaje, lenguaje } = useLenguaje();
   return (
-    <footer className="mt-auto border-t px-10 py-6">
+<footer className=" bottom-0 mt-auto border-t px-10 py-6">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 md:flex-row">
         <div  className="text-center md:text-left">
           <p className="text-sm">{dataLenguaje["footer"]["copyright"]}</p>

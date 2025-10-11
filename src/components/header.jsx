@@ -13,7 +13,7 @@ const Header = () => {
   };
 
   return (
-  <header className="bg-background sticky top-0 flex justify-between items-center py-[1.2rem] px-[2rem]">
+  <header className="bg-background sticky z-10 top-0 flex justify-between items-center py-[1.2rem] px-[2rem]">
       <div className="flex items-center gap-[0.75rem]">
         <svg
           className="logo h-8 w-8"

@@ -17,7 +17,7 @@ const IMAGES_ENDPOINT = `https://cdn.thesimpsonsapi.com/`; // https://cdn.thesim
 //https://cdn.thesimpsonsapi.com/500/character/1.webp
 //https://cdn.thesimpsonsapi.com/200/episode/1.webp
 //https://cdn.thesimpsonsapi.com/1280/location/1.webp
-const IMAGE_SIZEs= '500/'; // '200/' '1280/'
+const IMAGE_SIZEs= '500'; // '200/' '1280/'
 
 
 export const IMAGE = ({image_path})=> {

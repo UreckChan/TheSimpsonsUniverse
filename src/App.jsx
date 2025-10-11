@@ -1,6 +1,6 @@
 import { RouterProvider } from "react-router"
 
-import router from "./routes/routes.js"
+import router from "./routes/routes.jsx"
 
 
 function App() {

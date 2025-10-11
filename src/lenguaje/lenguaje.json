@@ -43,6 +43,48 @@
       "es": "Personajes Destacados",
       "en": "Featured Characters"
     }
+  },
+  "modal": {
+    "loading": {
+      "es": "Cargando...",
+      "en": "Loading..."
+    },
+    "name": {
+      "es": "Nombre desconocido",
+      "en": "Unknown name"
+    },
+    "occupation": {
+      "es": "Ocupación desconocida",
+      "en": "Unknown occupation"
+    },
+    "description": {
+      "es": "No hay descripción disponible.",
+      "en": "No description available."
+    },
+    "age": {
+      "es": "Edad desconocida",
+      "en": "Age unknown"
+    },
+    "gender": {
+      "es": "Género desconocido",
+      "en": "Unknown gender"
+    },
+    "what-gender": {
+      "es": "Género: ",
+      "en": "Gender: "
+    },
+    "what-age": {
+      "es": "Edad: ",
+      "en": "Age: "
+    },
+    "what-occupation": {
+      "es": "Ocupación: ",
+      "en": "Occupation: "
+    },
+    "phrases": {
+      "es": "Frases célebres",
+      "en": "Famous phrases"
+    }
   }
 
 

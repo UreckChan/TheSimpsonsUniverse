@@ -8,5 +8,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: 'https://ureckchan.github.io/SimpsonsUniverse/',
+  base: 'https://ureckchan.github.io/TheSimpsonsUniverse/',
+  publicDir: 'public'
 })

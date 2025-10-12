@@ -13,7 +13,7 @@ const Header = () => {
   };
 
   return (
-  <header className="bg-background sticky z-10 top-0 flex justify-between items-center py-[1.2rem] px-[2rem]">
+  <header className=" sticky top-0 flex justify-between items-center py-[1.2rem] px-[2rem]">
       <div className="flex items-center gap-[0.75rem]">
         <svg
           className="logo h-8 w-8"
@@ -37,63 +37,12 @@ const Header = () => {
       {/* Menú */}
       <div className={`menu ${open ? "open" : ""}  flex flex-row items-center gap-[1rem]`}>
  
-<nav className="navigation flex items-center gap-[1rem]">
-  <NavLink
-    to="/TheSimpsonsUniverse"
-    className={({ isActive }) =>
-      isActive
-        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
-        : "text-foreground hover:text-primary transition"
-    }
-  >
-    {dataLenguaje["header"]["home"][lenguaje]}
-  </NavLink>
-
-  <NavLink
-    to="/TheSimpsonsUniverse/characters"
-    className={({ isActive }) =>
-      isActive
-        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
-        : "text-foreground hover:text-primary transition"
-    }
-  >
-    {dataLenguaje["header"]["characters"][lenguaje]}
-  </NavLink>
-
-  <NavLink
-    to="/TheSimpsonsUniverse/episodes"
-    className={({ isActive }) =>
-      isActive
-        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
-        : "text-foreground hover:text-primary transition"
-    }
-  >
-    {dataLenguaje["header"]["episodes"][lenguaje]}
-  </NavLink>
-
-  <NavLink
-    to="/TheSimpsonsUniverse/ubications"
-    className={({ isActive }) =>
-      isActive
-        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
-        : "text-foreground hover:text-primary transition"
-    }
-  >
-    {dataLenguaje["header"]["ubications"][lenguaje]}
-  </NavLink>
-  <NavLink
-    to="/TheSimpsonsUniverse/about"
-    className={({ isActive }) =>
-      isActive
-        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
-        : "text-foreground hover:text-primary transition"
-    }
-  >
-    {dataLenguaje["header"]["about"][lenguaje]}
-  </NavLink>
-</nav>
-
-
+        <nav className="navigation flex items-center gap-[1rem] ">
+          <NavLink to="/">{dataLenguaje["header"]["home"][lenguaje]}</NavLink>
+          <NavLink to="/characters">{dataLenguaje["header"]["characters"][lenguaje]}</NavLink>
+          <NavLink to="/episodes">{dataLenguaje["header"]["episodes"][lenguaje]}</NavLink>
+          <NavLink to="/ubications">{dataLenguaje["header"]["ubications"][lenguaje]}</NavLink>
+        </nav>
 
         <div className="settings flex items-center gap-[1rem]">
           {/* Botón para tema */}

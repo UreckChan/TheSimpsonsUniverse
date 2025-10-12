@@ -39,7 +39,7 @@ const Header = () => {
  
 <nav className="navigation flex items-center gap-[1rem]">
   <NavLink
-    to="/"
+    to="/TheSimpsonsUniverse"
     className={({ isActive }) =>
       isActive
         ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
@@ -50,7 +50,7 @@ const Header = () => {
   </NavLink>
 
   <NavLink
-    to="/characters"
+    to="/TheSimpsonsUniverse/characters"
     className={({ isActive }) =>
       isActive
         ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
@@ -61,7 +61,7 @@ const Header = () => {
   </NavLink>
 
   <NavLink
-    to="/episodes"
+    to="/TheSimpsonsUniverse/episodes"
     className={({ isActive }) =>
       isActive
         ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
@@ -72,7 +72,7 @@ const Header = () => {
   </NavLink>
 
   <NavLink
-    to="/ubications"
+    to="/TheSimpsonsUniverse/ubications"
     className={({ isActive }) =>
       isActive
         ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
@@ -82,7 +82,7 @@ const Header = () => {
     {dataLenguaje["header"]["ubications"][lenguaje]}
   </NavLink>
   <NavLink
-    to="/about"
+    to="/TheSimpsonsUniverse/about"
     className={({ isActive }) =>
       isActive
         ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"

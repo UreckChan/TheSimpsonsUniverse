@@ -1,3 +1,4 @@
+export const HOME = '/TheSimpsonsUniverse';
 
 const SIMPSONS_API_URL = 'https://thesimpsonsapi.com/api';
 

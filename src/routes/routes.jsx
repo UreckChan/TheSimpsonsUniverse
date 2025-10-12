@@ -8,39 +8,41 @@ import { CharactersProvider } from "../context/characters.jsx";
 import { EpisodesProvider } from "../context/episodes.jsx";
 import { UbicationsProvider } from "../context/ubications.jsx";
 import About from "../components/pages/about.jsx";
+import { HOME } from "../configs/config.js";
+
 
 
 const router = createBrowserRouter([
   {
-    path: "/",
+    path: `${HOME}/`,
     element: <CharactersProvider>
     <Index/>
     </CharactersProvider>,
   },
   {
-    path: "/characters",
+    path: `${HOME}/characters`,
     element: <CharactersProvider>
     <Characters/>
     </CharactersProvider>,
   },
   {
-    path: "/episodes",
+    path: `${HOME}/episodes`,
     element: <EpisodesProvider>
     <Episodes/>
     </EpisodesProvider>,
   },
   {
-    path: "/ubications",
+    path: `${HOME}/ubications`,
     element: <UbicationsProvider>
     <Ubications/>
     </UbicationsProvider>,
   },
   {
-    path: "/about",
+    path: `${HOME}/about`,
     element: <About/>,
   },
   {
-    path: "*",
+    path: `${HOME}*`,
     element: <CharactersProvider>
       <Index/>
     </CharactersProvider>,

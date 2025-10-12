@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useTheme } from "../hooks/useTheme";
 import { NavLink } from "react-router";
 import { useLenguaje } from "../hooks/useLenguaje";
+import { HOME } from "../configs/config";
 
 const Header = () => {
   const { theme, setTheme } = useTheme()
@@ -13,7 +14,7 @@ const Header = () => {
   };
 
   return (
-  <header className=" sticky top-0 flex justify-between items-center py-[1.2rem] px-[2rem]">
+  <header className=" sticky z-10 top-0 flex justify-between items-center py-[1.2rem] px-[2rem]">
       <div className="flex items-center gap-[0.75rem]">
         <svg
           className="logo h-8 w-8"
@@ -38,10 +39,11 @@ const Header = () => {
       <div className={`menu ${open ? "open" : ""}  flex flex-row items-center gap-[1rem]`}>
  
         <nav className="navigation flex items-center gap-[1rem] ">
-          <NavLink to="/">{dataLenguaje["header"]["home"][lenguaje]}</NavLink>
-          <NavLink to="/characters">{dataLenguaje["header"]["characters"][lenguaje]}</NavLink>
-          <NavLink to="/episodes">{dataLenguaje["header"]["episodes"][lenguaje]}</NavLink>
-          <NavLink to="/ubications">{dataLenguaje["header"]["ubications"][lenguaje]}</NavLink>
+          <NavLink to={`${HOME}/`}>{dataLenguaje["header"]["home"][lenguaje]}</NavLink>
+          <NavLink to={`${HOME}/characters`}>{dataLenguaje["header"]["characters"][lenguaje]}</NavLink>
+          <NavLink to={`${HOME}/episodes`}>{dataLenguaje["header"]["episodes"][lenguaje]}</NavLink>
+          <NavLink to={`${HOME}/ubications`}>{dataLenguaje["header"]["ubications"][lenguaje]}</NavLink>
+          <NavLink to={`${HOME}/about`}>{dataLenguaje["header"]["about"][lenguaje]}</NavLink>
         </nav>
 
         <div className="settings flex items-center gap-[1rem]">

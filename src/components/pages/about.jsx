@@ -12,7 +12,7 @@ const About = () => {
 <div className="flex flex-col md:flex-row items-center justify-center gap-6">
   <div className="relative aspect-square w-90 sm:w-120 md:w-200 lg:w-300 rounded-full bg-yellow-300 border-4 border-white shadow-lg overflow-hidden flex items-center justify-center">
     <img
-      src={"/Logo.png" || "../../../assets/Logo.png"}
+      src={"./Logo.png" || "../../../assets/Logo.png"}
       alt="Logo"
       className="object-cover w-full h-full rounded-full"
     />

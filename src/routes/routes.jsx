@@ -12,35 +12,35 @@ import About from "../components/pages/about.jsx";
 
 const router = createBrowserRouter([
   {
-    path: "/",
+    path: "/TheSimpsonsUniverse",
     element: <CharactersProvider>
     <Index/>
     </CharactersProvider>,
   },
   {
-    path: "/characters",
+    path: "/TheSimpsonsUniverse/characters",
     element: <CharactersProvider>
     <Characters/>
     </CharactersProvider>,
   },
   {
-    path: "/episodes",
+    path: "/TheSimpsonsUniverse/episodes",
     element: <EpisodesProvider>
     <Episodes/>
     </EpisodesProvider>,
   },
   {
-    path: "/ubications",
+    path: "/TheSimpsonsUniverse/ubications",
     element: <UbicationsProvider>
     <Ubications/>
     </UbicationsProvider>,
   },
   {
-    path: "/about",
+    path: "/TheSimpsonsUniverse/about",
     element: <About/>,
   },
   {
-    path: "*",
+    path: "/TheSimpsonsUniverse/*",
     element: <CharactersProvider>
       <Index/>
     </CharactersProvider>,

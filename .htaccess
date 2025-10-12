@@ -1,0 +1,17 @@
+<IfModule mod_negotiation.c>
+  Options -MultiViews
+</IfModule>
+ 
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /TheSimpsonsUnivers/
+  RewriteRule ^TheSimpsonsUnivers/index\.html$ - [L]
+ 
+  # Si la solicitud es para un archivo o directorio existente, no hagas nada
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+ 
+  # Si no, redirige todo a index.html
+  RewriteRule . /TheSimpsonsUnivers/index.html [L]
+</IfModule>

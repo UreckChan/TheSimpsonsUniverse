@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import Modal from "./modal.jsx";
 import { useLenguaje } from "../../../hooks/useLenguaje.js";
+import CharacterModal from "./characterModal.jsx";
 
-const Character = ({ image, name, occupation, description, info }) => {
+const Character = ({ image, name, occupation, info }) => {
   const [isOpen, setIsOpen] = useState(false);
   const { dataLenguaje, lenguaje } = useLenguaje();
 
@@ -12,14 +12,14 @@ const Character = ({ image, name, occupation, description, info }) => {
         className="character-card z-1 flex flex-col items-start rounded-lg shadow-md p-4 cursor-pointer hover:scale-105 hover:z-2 transition-transform"
         onClick={() => setIsOpen(true)}
       >
-        <img src={image} alt={name} className="mb-2" />
+        <div className="w-full h-[250px] aspect-w-16 aspect-h-9 mb-2 overflow-hidden rounded-lg">
+          <img src={image} alt={name} className="w-full h-full object-cover" />
+        </div>
         <h2 className="text-lg font-semibold">{name || dataLenguaje["modal"]["name"][lenguaje]}</h2>
-        <small className="font-light">{occupation || dataLenguaje["modal"]["occupation"][lenguaje]}</small>
+        <small className="font-light line-clamp-2">{occupation || dataLenguaje["modal"]["occupation"][lenguaje]}</small>
       </div>
 
-      <Modal isOpen={isOpen} onClose={() => setIsOpen(false)} image={image} info={info} >
-        <p>{description || dataLenguaje["modal"]["description"][lenguaje]}</p>
-      </Modal>
+      <CharacterModal isOpen={isOpen} onClose={() => setIsOpen(false)} image={image} info={info} />
     </>
   );
 };

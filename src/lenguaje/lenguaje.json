@@ -3,6 +3,7 @@
     "mail": "urielgomezbecerril@gmail.com",
     "github": "https://github.com/UreckChan/TheSimpsonsUniverse",
     "linkedin": "https://www.linkedin.com/in/uriel-gomez-becerril/",
+    "portfolio": "https://ureckchan.github.io/Portfolio/",
     "page-name": "The Simpsons Universe",
     "header": {
     "home": {
@@ -20,6 +21,10 @@
     "ubications": {
       "es": "Ubicaciones",
       "en": "Ubications"
+    },
+    "about": {
+      "es": "Acerca de",
+      "en": "About"
     }
   },
   "footer": {
@@ -69,6 +74,10 @@
       "es": "Género desconocido",
       "en": "Unknown gender"
     },
+    "birthdate": {
+      "es": "Fecha de nacimiento desconocida",
+      "en": "Unknown birthdate"
+    },
     "what-gender": {
       "es": "Género: ",
       "en": "Gender: "
@@ -81,11 +90,211 @@
       "es": "Ocupación: ",
       "en": "Occupation: "
     },
+    "what-birthdate": {
+      "es": "Fecha de nacimiento: ",
+      "en": "Birthdate: "
+    },
     "phrases": {
       "es": "Frases célebres",
       "en": "Famous phrases"
+    },
+    "without-phrases": {
+      "es": "Este personaje no tiene frases célebres.",
+      "en": "This character has no famous phrases."
+    },
+    "episode-number": {
+      "es": "Número de episodio desconocido",
+      "en": "Unknown episode number"
+    },
+    "season": {
+      "es": "Temporada desconocida",
+      "en": "Unknown season"
+    },
+    "synopsis": {
+      "es": "Sinopsis no disponible.",
+      "en": "Synopsis not available."
+    },
+    "what-season": {
+      "es": "Temporada: ",
+      "en": "Season: "
+    },
+    "what-episode-number": {
+      "es": "Episodio: ",
+      "en": "Episode: "
+    },
+    "what-air-date": {
+      "es": "Fecha de emisión: ",
+      "en": "Air date: "
+    },
+    "town": {
+      "es": "Pueblo desconocido",
+      "en": "Unknown town"
+    },
+    "use": {
+      "es": "Uso desconocido",
+      "en": "Unknown use"
+    },
+    "what-town": {
+      "es": "Pueblo: ",
+      "en": "Town: "
+    },
+    "what-use": {
+      "es": "Uso: ",
+      "en": "Use: "
+    }
+  },
+  "characters": {
+    "header":{
+      "es": "Personajes",
+      "en": "Characters"
+    },
+    "loading": {
+      "es": "Cargando personajes...",
+      "en": "Loading characters..."
+    },
+    "error": {
+      "es": "Error al cargar los personajes.",
+      "en": "Error loading characters."
+    },
+    "no-characters": {
+      "es": "No se encontraron personajes.",
+      "en": "No characters found."
+    },
+    "see-more": {
+      "es": "Ver más personajes",
+      "en": "See more characters"
+    }
+  },
+  "episodes": {
+    "header":{
+      "es": "Episodios",
+      "en": "Episodes"
+    },
+    "loading": {
+      "es": "Cargando episodios...",
+      "en": "Loading episodes..."
+    },
+    "error": {
+      "es": "Error al cargar los episodios.",
+      "en": "Error loading episodes."
+    },
+    "no-episodes": {
+      "es": "No se encontraron episodios.",
+      "en": "No episodes found."
+    },
+    "see-more": {
+      "es": "Ver más episodios",
+      "en": "See more episodes"
+    }
+  },
+  "ubications": {
+    "header": {
+      "es": "Ubicaciones",
+      "en": "Ubications"
+    },
+    "loading": {
+      "es": "Cargando ubicaciones...",
+      "en": "Loading ubications..."
+    },
+    "error": {
+      "es": "Error al cargar las ubicaciones.",
+      "en": "Error loading ubications."
+    },
+    "no-ubications": {
+      "es": "No se encontraron ubicaciones.",
+      "en": "No ubications found."
+    },
+    "see-more": {
+      "es": "Ver más ubicaciones",
+      "en": "See more ubications"
+    }
+  },
+  "about": {
+    "title": {
+      "es": "Acerca de The Simpsons Universe",
+      "en": "About The Simpsons Universe"
+    },
+    "description1": {
+      "es": "The Simpsons Universe es un proyecto personal desarrollado por Uriel Gomez Becerril. Utiliza la API pública de The Simpsons para proporcionar información detallada sobre personajes, episodios y ubicaciones de la serie animada Los Simpson.",
+      "en": "The Simpsons Universe is a personal project developed by Uriel Gomez Becerril. It uses the public The Simpsons API to provide detailed information about characters, episodes, and locations from the animated series The Simpsons."
+    },
+    "description2": {
+      "es": "El objetivo principal de este proyecto es practicar el consumo de APIs REST y mejorar las habilidades en desarrollo web utilizando React y Tailwind CSS.",
+      "en": "The main goal of this project is to practice consuming REST APIs and improve web development skills using React and Tailwind CSS."
+    },
+    "author": {
+      "es": "Autor",
+      "en": "Author"
+    },
+    "portfolio": {
+      "es": "Visita mi Portafolio",
+      "en": "Visit my Portfolio"
+    },
+    "main-features": {
+      "es": "Características principales",
+      "en": "Main features"
+    }, 
+    "features-list": {
+      "es": [
+        "Interfaz atractiva y responsiva.",
+        "Navegación sencilla entre secciones.",
+        "Búsqueda y filtrado de personajes, episodios y ubicaciones.",
+        "Visualización detallada de información en modales."
+      ],
+      "en": [
+        "Attractive and responsive interface.",
+        "Easy navigation between sections.",
+        "Search and filter characters, episodes, and locations.",
+        "Detailed information display in modals."
+      ]
+    },
+    "data-source": {
+      "es": "Fuente de datos",
+      "en": "Data source"
+    },
+    "data-source-description": {
+      "es": "Este proyecto utiliza la API pública de The Simpsons, que no me pertenece. ",
+      "en": "This project uses the public The Simpsons API, which does not belong to me. "
+    },
+    "data-source-description-2": {
+      "es": "La API fue desarrollada por ",
+      "en": "The API was developed by "
+    },
+    "data-source-link": {
+      "es": "La API está disponible en ",
+      "en": "The API is available at "
+    },
+    "technologies": {
+      "es": "Tecnologías utilizadas",
+      "en": "Technologies used"
+    },
+    "technologies-list": {
+      "es": [
+        "Frontend: React.js",
+        "Estilos: CSS / TailwindCSS",
+        "API Pública: The Simpsons API",
+        "HTTP Requests: Axios",
+        "Lógica: JavaScript (ES6+)",
+        "Control de versiones: Git / GitHub",
+        "Construcción y Bundling: Vite/GitHub Pages"
+      ],
+      "en": [
+        "Frontend: React.js",
+        "Styles: CSS / TailwindCSS",
+        "Public API: The Simpsons API",
+        "HTTP Requests: Axios",
+        "Logic: JavaScript (ES6+)",
+        "Version Control: Git / GitHub",
+        "Build and Bundling: Vite/GitHub Pages"
+      ]
+    },
+    "license": {
+      "es": "Licencia",
+      "en": "License"
+    },
+    "license-text": {
+      "es": "Este proyecto fue creado con fines educativos y de práctica personal. Los datos e imágenes de The Simpsons son propiedad de Fox / Disney y se utilizan únicamente con fines demostrativos.",
+      "en": "This project was created for educational and personal practice purposes. The data and images of The Simpsons are the property of Fox / Disney and are used solely for demonstration purposes."
     }
   }
-
-
 }

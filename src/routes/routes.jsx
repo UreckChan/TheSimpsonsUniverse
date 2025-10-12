@@ -5,6 +5,9 @@ import Episodes from "../components/pages/episodes.jsx";
 import Characters from "../components/pages/characters.jsx";
 import Ubications from "../components/pages/ubications.jsx";
 import { CharactersProvider } from "../context/characters.jsx";
+import { EpisodesProvider } from "../context/episodes.jsx";
+import { UbicationsProvider } from "../context/ubications.jsx";
+import About from "../components/pages/about.jsx";
 
 
 const router = createBrowserRouter([
@@ -22,15 +25,19 @@ const router = createBrowserRouter([
   },
   {
     path: "/episodes",
-    element: <CharactersProvider>
+    element: <EpisodesProvider>
     <Episodes/>
-    </CharactersProvider>,
+    </EpisodesProvider>,
   },
   {
     path: "/ubications",
-    element: <CharactersProvider>
+    element: <UbicationsProvider>
     <Ubications/>
-    </CharactersProvider>,
+    </UbicationsProvider>,
+  },
+  {
+    path: "/about",
+    element: <About/>,
   },
   {
     path: "*",

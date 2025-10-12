@@ -37,12 +37,63 @@ const Header = () => {
       {/* Menú */}
       <div className={`menu ${open ? "open" : ""}  flex flex-row items-center gap-[1rem]`}>
  
-        <nav className="navigation flex items-center gap-[1rem] ">
-          <NavLink to="/">{dataLenguaje["header"]["home"][lenguaje]}</NavLink>
-          <NavLink to="/characters">{dataLenguaje["header"]["characters"][lenguaje]}</NavLink>
-          <NavLink to="/episodes">{dataLenguaje["header"]["episodes"][lenguaje]}</NavLink>
-          <NavLink to="/ubications">{dataLenguaje["header"]["ubications"][lenguaje]}</NavLink>
-        </nav>
+<nav className="navigation flex items-center gap-[1rem]">
+  <NavLink
+    to="/"
+    className={({ isActive }) =>
+      isActive
+        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
+        : "text-foreground hover:text-primary transition"
+    }
+  >
+    {dataLenguaje["header"]["home"][lenguaje]}
+  </NavLink>
+
+  <NavLink
+    to="/characters"
+    className={({ isActive }) =>
+      isActive
+        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
+        : "text-foreground hover:text-primary transition"
+    }
+  >
+    {dataLenguaje["header"]["characters"][lenguaje]}
+  </NavLink>
+
+  <NavLink
+    to="/episodes"
+    className={({ isActive }) =>
+      isActive
+        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
+        : "text-foreground hover:text-primary transition"
+    }
+  >
+    {dataLenguaje["header"]["episodes"][lenguaje]}
+  </NavLink>
+
+  <NavLink
+    to="/ubications"
+    className={({ isActive }) =>
+      isActive
+        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
+        : "text-foreground hover:text-primary transition"
+    }
+  >
+    {dataLenguaje["header"]["ubications"][lenguaje]}
+  </NavLink>
+  <NavLink
+    to="/about"
+    className={({ isActive }) =>
+      isActive
+        ? "text-primary font-semibold border-b-2 border-primary pointer-events-none opacity-70"
+        : "text-foreground hover:text-primary transition"
+    }
+  >
+    {dataLenguaje["header"]["about"][lenguaje]}
+  </NavLink>
+</nav>
+
+
 
         <div className="settings flex items-center gap-[1rem]">
           {/* Botón para tema */}
